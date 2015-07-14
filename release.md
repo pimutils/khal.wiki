@@ -15,3 +15,5 @@
 * upload packages
     * scp dist/khal-x.y.z* lostpackets.de:lostpackets.de/khal/downloads/
     * twine upload dist/*
+* push tags
+    * git push --tags
