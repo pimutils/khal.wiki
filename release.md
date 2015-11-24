@@ -7,7 +7,8 @@
 * tag release
     * git tag -s -a vx.y.z -m 'release x.y.z'
 * build wheel and tgz
-    * install `wheel` (setuptools might need an update as well)
+    * make sure git repo is clean
+    * pip install `wheel` (setuptools might need an update as well)
     * python setup.py bdist_wheel --universal
     * python setup.py sdist
 * upload packages
