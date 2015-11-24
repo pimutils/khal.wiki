@@ -4,12 +4,10 @@
     * make doc
     * upload doc ( rsync -av build/html/ lostpackets.de:lostpackets.de/khal/ )
 * update CHANGELOG.rst
-* build package
-    * install wheel
-    * might need to upgrade setuptools
 * tag release
     * git tag -s -a vx.y.z -m 'release x.y.z'
 * build wheel and tgz
+    * install `wheel` (setuptools might need an update as well)
     * python setup.py bdist_wheel --universal
     * python setup.py sdist
 * upload packages
