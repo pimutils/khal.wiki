@@ -16,3 +16,4 @@
     * twine upload dist/*
 * push tags
     * git push --tags
+* copy release notes to github ( https://github.com/pimutils/khal/releases )
