@@ -5,7 +5,7 @@
     * upload doc ( `rsync -av build/html/ lostpackets.de:lostpackets.de/khal/` )
 * update CHANGELOG.rst
 * tag release
-    * git tag -s -a vx.y.z -m 'release x.y.z'
+    * GPG_TTY=`tty` git tag -s -a vx.y.z -m 'release x.y.z'
 * build wheel and tgz
     * make sure git repo is clean
     * pip install --upgrade wheel setuptools pip
