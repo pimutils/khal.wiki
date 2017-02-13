@@ -9,7 +9,7 @@
 * build wheel and tgz
     * make sure git repo is clean
     * pip install --upgrade wheel setuptools pip
-    * python setup.py bdist_wheel
+    * python setup.py bdist_wheel sdist
     * python setup.py sdist
 * upload packages
     * scp dist/khal-x.y.z* lostpackets.de:lostpackets.de/khal/downloads/
