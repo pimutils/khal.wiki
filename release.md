@@ -12,8 +12,8 @@
     * pip install --upgrade wheel setuptools pip
     * python setup.py bdist_wheel sdist
 * upload packages
-    * scp dist/khal-$RELEASE* lostpackets.de:lostpackets.de/khal/downloads/
-    * twine upload dist/khal-$RELEASE.*
+    * scp dist/khal-$RELEASE(.tar.gz|-py3-none-any.whl) lostpackets.de:lostpackets.de/khal/downloads/
+    * twine upload dist/khal-$RELEASE(.tar.gz|-py3-none-any.whl)
 * push tags
     * git push --tags
 * copy release notes to github ( https://github.com/pimutils/khal/releases )
