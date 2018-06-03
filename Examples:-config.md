@@ -25,5 +25,5 @@ highlight_event_days = True
 [view]
 frame = top
 event_view_always_visible = True
-#agenda_event_format = {calendar-color}{cancelled}{start-end-time-style} {title}{repeat-symbol}{description-separator}{location}{reset}
+agenda_event_format = {calendar-color}{cancelled}{start-end-time-style} {title}{repeat-symbol}{description-separator}{location}{reset}
 ```
