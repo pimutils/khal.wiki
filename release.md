@@ -1,4 +1,4 @@
-* update doc
+* [Optional, only for new major releases] update doc
     * create a new blog post
     * remember to create an entry in doc/source/news.rst
     * make doc
@@ -12,7 +12,7 @@
     * pip install --upgrade wheel setuptools pip
     * python setup.py bdist_wheel sdist
 * upload packages
-    * scp dist/khal-$RELEASE(.tar.gz|-py3-none-any.whl) lostpackets.de:lostpackets.de/khal/downloads/
+    * [Not done any more] scp dist/khal-$RELEASE(.tar.gz|-py3-none-any.whl) lostpackets.de:lostpackets.de/khal/downloads/
     * twine upload dist/khal-$RELEASE(.tar.gz|-py3-none-any.whl)
 * push tags
     * git push --tags
